@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа по информатике</title>
+    <link rel="stylesheet" href="style.css"> 
+    <script type="text/javascript" src="app.js" defer=""></script>
+
+</head>
+<body>
+
+  <header>
+
+    <div class="logo">
+        <img src="img/logo.jpg">
+    </div>
+
+    <h1 class="site-title">Лабораторная работа номер 5</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#section1">Обо мне</a></li>
+            <li><a href="#section2">Фотографии Китая</a></li>
+        </ul>
+    </nav>
+
+  </header>
+    
+
+
+    <div class="slider-container">
+        <div class="slider">
+          <img id='im1' src="img/1.png"  height="10px" onclick="openFullscreenImage(this)">
+          <img id='im2' src="img/2.png"  height="100px" onclick="openFullscreenImage(this)">
+          <img id='im3' src="img/3.png"  height="100px" onclick="openFullscreenImage(this)">
+          <img id='im4' src="img/4.png"  height="100px" onclick="openFullscreenImage(this)">
+        </div>
+        <button class="prev-button" aria-label="Посмотреть предыдущий слайд">&lt;</button>
+        <button class="next-button" aria-label="Посмотреть следующий слайд">&gt</button>  
+    </div>
+
+    <section id="section1">
+
+      <div class="text_o_nas">
+        <h1>Обо мне:</h1>
+        <p>Меня зовут Алёна Васина мне 18 лет, я из Ухты
+        </p>
+        <p>Моя мечта побывать в Китае как вы можете заметить и получить автомат по информатике
+        </p>
+        <p>Wo xihuan Zhongguo 
+        </p>
+      </div>
+    </section>
+
+
+    <section id="section2">
+      
+      <div class="column-container">
+
+        <div class="column">
+            <h2>Китайская стена</h2>
+            <img src="img/5.jpg" class="pic" onclick="openFullscreenImage(this)">
+            
+        </div>
+
+        <div class="column">
+            <h2>Красные фонари, Китайская традиция</h2>
+            <img src="img/6.jpg" class="pic" onclick="openFullscreenImage(this)">
+            
+        </div>
+
+        <div class="column">
+            <h2>Известный царь</h2>
+            <img src="img/7.jpg" class="pic" onclick="openFullscreenImage(this)">
+            
+        </div>
+
+      </div>
+
+    <div class="column-container">
+
+        <div class="column">
+            <h2>Китайский храм</h2>
+            <img src="img/8.jpg" class="pic" onclick="openFullscreenImage(this)">
+            
+        </div>
+
+        <div class="column">
+            <h2>Рыбки</h2>
+            <img src="img/9.jpg" class="pic" onclick="openFullscreenImage(this)">
+          
+        </div>
+
+        <div class="column">
+            <h2>Вход в знаменитый китайский парк</h2>
+            <img src="img/10.jpg" class="pic" onclick="openFullscreenImage(this)">
+          
+        </div>
+
+    </div>
+
+    <div id="fullscreen-container" class="hidden">
+      <span class="close-button" onclick="closeFullscreenImage()">&times;</span>
+      <img src="" alt="Полноэкранное изображение" id="fullscreen-image">
+    </div>
+
+    </section>
+
+    <section id="section3">
+
+    <form class="obratnuj-zvonok" autocomplete="off" /*action='email.php'*/ method='post'>
+        <div class="form-zvonok"> 
+          
+          <div>
+            <label>Имя <span>*</span></label>
+            <input type='text' name='name' required></div>
+          <div>
+            <label>Номер телефона (с кодом) <span>*</span></label>
+            <input type='text' name='phone' required></div>
+          <div>
+            <label>Сообщение</label>
+            <input type='text' name='message'>
+          </div>
+
+          <div>
+            <label>Введите текст с картинки<span>*</span></label>
+            <input type='text' name='capcha' required>
+          </div>
+          <img src="img/capcha.jpg" class="pic">
+          <input class="bot-send-mail" type='submit' value='Послать заявку'>
+        </div>
+    </form>
+
+    </section>
+
+    <button id="scrollToTopButton">Вверх</button>
+
+
+</body>
+</html>
